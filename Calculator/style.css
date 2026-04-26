@@ -1,0 +1,186 @@
+:root {
+    --bg-body: #0d0f14;
+    --calc-bg: #1c1f26;
+    --calc-shadow: 0 30px 60px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255,255,255,0.1);
+    --display-text: #ffffff;
+    --display-secondary: #8e95a5;
+    
+    --btn-num-bg: #2b303b;
+    --btn-num-hover: #3a414f;
+    --btn-num-text: #ffffff;
+    
+    --btn-top-bg: #4a5568;
+    --btn-top-hover: #5a677d;
+    --btn-top-text: #ffffff;
+    
+    --btn-op-bg: #3b82f6;
+    --btn-op-hover: #60a5fa;
+    --btn-op-text: #ffffff;
+    
+    --btn-eq-bg: #10b981;
+    --btn-eq-hover: #34d399;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-body);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: radial-gradient(circle at 50% 0%, #1f2533 0%, #0d0f14 60%);
+}
+
+.calculator-wrapper {
+    perspective: 1000px;
+}
+
+.calculator {
+    background: var(--calc-bg);
+    width: 340px;
+    border-radius: 40px;
+    padding: 30px 25px;
+    box-shadow: var(--calc-shadow);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    /* Subtle 3D rotation effect for realism */
+    transform: rotateX(5deg);
+    transition: transform 0.3s ease;
+}
+
+.calculator:hover {
+    transform: rotateX(0deg);
+}
+
+/* Display */
+.display {
+    width: 100%;
+    min-height: 120px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    margin-bottom: 25px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    word-wrap: break-word;
+    word-break: break-all;
+    box-shadow: inset 0 5px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.previous-operand {
+    color: var(--display-secondary);
+    font-size: 1.2rem;
+    font-weight: 400;
+    min-height: 24px;
+    margin-bottom: 5px;
+}
+
+.current-operand {
+    color: var(--display-text);
+    font-size: 3rem;
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: -1px;
+}
+
+/* Keypad Grid */
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Buttons */
+.btn {
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    height: 65px;
+    font-family: inherit;
+    font-size: 1.5rem;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.15s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2), inset 0 1px 1px rgba(255,255,255,0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn:active {
+    transform: scale(0.92);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+/* Specific Button Styles */
+.btn-num {
+    background: var(--btn-num-bg);
+    color: var(--btn-num-text);
+}
+
+.btn-num:hover {
+    background: var(--btn-num-hover);
+}
+
+.btn-top {
+    background: var(--btn-top-bg);
+    color: var(--btn-top-text);
+    font-size: 1.3rem;
+}
+
+.btn-top:hover {
+    background: var(--btn-top-hover);
+}
+
+.btn-op {
+    background: var(--btn-op-bg);
+    color: var(--btn-op-text);
+    font-weight: 500;
+}
+
+.btn-op:hover {
+    background: var(--btn-op-hover);
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+.btn-equals {
+    background: var(--btn-eq-bg);
+    color: white;
+}
+
+.btn-equals:hover {
+    background: var(--btn-eq-hover);
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.5);
+}
+
+/* Zero button spans 2 columns */
+.zero-btn {
+    grid-column: span 2;
+    border-radius: 35px;
+    text-align: left;
+    padding-left: 28px;
+}
+
+/* Active operation state */
+.btn-op.active {
+    background: #ffffff;
+    color: var(--btn-op-bg);
+}
+
+/* Pulse animation on calculate */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.pulse {
+    animation: pulse 0.3s ease-out;
+}

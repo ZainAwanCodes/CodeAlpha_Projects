@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Google Fonts for a sleek digital look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="calculator-wrapper">
+        <div class="calculator">
+            <!-- Display Section -->
+            <div class="display">
+                <div class="previous-operand" id="previous-operand"></div>
+                <div class="current-operand" id="current-operand">0</div>
+            </div>
+
+            <!-- Keypad Section -->
+            <div class="keypad">
+                <button class="btn btn-top" data-action="clear" id="clear-btn">AC</button>
+                <button class="btn btn-top" data-action="delete">⌫</button>
+                <button class="btn btn-top" data-action="percent">%</button>
+                <button class="btn btn-op" data-action="operation">÷</button>
+
+                <button class="btn btn-num" data-action="number">7</button>
+                <button class="btn btn-num" data-action="number">8</button>
+                <button class="btn btn-num" data-action="number">9</button>
+                <button class="btn btn-op" data-action="operation">×</button>
+
+                <button class="btn btn-num" data-action="number">4</button>
+                <button class="btn btn-num" data-action="number">5</button>
+                <button class="btn btn-num" data-action="number">6</button>
+                <button class="btn btn-op" data-action="operation">−</button>
+
+                <button class="btn btn-num" data-action="number">1</button>
+                <button class="btn btn-num" data-action="number">2</button>
+                <button class="btn btn-num" data-action="number">3</button>
+                <button class="btn btn-op" data-action="operation">+</button>
+
+                <button class="btn btn-num zero-btn" data-action="number">0</button>
+                <button class="btn btn-num" data-action="number">.</button>
+                <button class="btn btn-equals" data-action="calculate">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

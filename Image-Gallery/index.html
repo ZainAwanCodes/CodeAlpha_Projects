@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | Premium Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Animated Background Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <header>
+        <div class="header-content">
+            <h1>Lumina Gallery</h1>
+            <p>Experience the world through our meticulously curated visual journey.</p>
+        </div>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">
+                <span class="btn-text">All Spaces</span>
+                <span class="btn-glow"></span>
+            </button>
+            <button class="filter-btn" data-filter="nature">
+                <span class="btn-text">Nature</span>
+                <span class="btn-glow"></span>
+            </button>
+            <button class="filter-btn" data-filter="architecture">
+                <span class="btn-text">Architecture</span>
+                <span class="btn-glow"></span>
+            </button>
+            <button class="filter-btn" data-filter="technology">
+                <span class="btn-text">Technology</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <!-- Nature -->
+        <div class="gallery-item" data-category="nature">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Majestic mountain landscape with river">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <p class="category-tag">Nature</p>
+                        <h3>Valley of Light</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1426604908855-1f51c07f4a76?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Beautiful landscape of a lake and forest">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <p class="category-tag">Nature</p>
+                        <h3>Mirror Lake</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="gallery-item" data-category="nature">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Misty forest in the morning">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <p class="category-tag">Nature</p>
+                        <h3>Morning Mist</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Architecture -->
+        <div class="gallery-item" data-category="architecture">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern glass skyscraper towering up">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <p class="category-tag">Architecture</p>
+                        <h3>Skyward Glass</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="architecture">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Abstract architectural spiral stairs">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <p class="category-tag">Architecture</p>
+                        <h3>Infinite Spiral</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="architecture">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Minimalist interior living room">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <p class="category-tag">Architecture</p>
+                        <h3>Minimalist Haven</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technology -->
+        <div class="gallery-item" data-category="technology">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Futuristic circuit board processor">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <p class="category-tag">Technology</p>
+                        <h3>Quantum Core</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="technology">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cyberpunk developer laptop workspace">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <p class="category-tag">Technology</p>
+                        <h3>Creator Matrix</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="technology">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Blue illuminated server data center">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <p class="category-tag">Technology</p>
+                        <h3>Data Nexus</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Fullscreen Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-backdrop"></div>
+        <div class="lightbox-content">
+            <button class="control-btn close-btn" id="close-btn" aria-label="Close lightbox">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="control-btn nav-btn prev-btn" id="prev-btn" aria-label="Previous image">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            
+            <div class="lightbox-img-container">
+                <div class="loader" id="lightbox-loader"></div>
+                <img src="" alt="Enlarged gallery image" id="lightbox-img">
+                <div class="lightbox-details">
+                    <span class="lightbox-category" id="lightbox-category">Category</span>
+                    <h2 class="lightbox-caption" id="lightbox-caption">Caption goes here</h2>
+                </div>
+            </div>
+            
+            <button class="control-btn nav-btn next-btn" id="next-btn" aria-label="Next image">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
